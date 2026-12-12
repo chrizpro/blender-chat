@@ -1,0 +1,46 @@
+{
+  "providers": {
+    "CODEX": {
+      "label": "Codex (OpenAI)",
+      "models": [
+        {
+          "id": "latest",
+          "label": "Latest (auto)",
+          "description": "Always the newest recommended Codex model (follows the CLI's live model list)"
+        },
+        {
+          "id": "default",
+          "label": "Account default",
+          "description": "Let Codex pick, using your Codex config"
+        }
+      ],
+      "default": "latest"
+    },
+    "CLAUDE": {
+      "label": "Claude",
+      "models": [
+        {
+          "id": "claude-sonnet-5-5",
+          "label": "Sonnet 5.5",
+          "description": "Balanced speed and capability (recommended)"
+        },
+        {
+          "id": "claude-haiku-5-5",
+          "label": "Haiku 5.5",
+          "description": "Fastest and cheapest"
+        },
+        {
+          "id": "claude-opus-5-5",
+          "label": "Opus 5.5",
+          "description": "Strong all-rounder for harder tasks"
+        },
+        {
+          "id": "claude-fable-5-2",
+          "label": "Fable 5.2",
+          "description": "Most capable, highest cost"
+        }
+      ],
+      "default": "claude-sonnet-5-5"
+    }
+  }
+}

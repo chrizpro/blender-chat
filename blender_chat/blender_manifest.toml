@@ -1,0 +1,20 @@
+schema_version = "1.0.0"
+
+id = "blender_chat"
+version = "0.2.1"
+name = "Blender Chat"
+tagline = "AI chat assistant that can inspect and edit your scene"
+maintainer = "Blender Chat"
+type = "add-on"
+
+blender_version_min = "5.1.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+tags = ["Development", "User Interface"]
+
+[permissions]
+network = "Talks to the AI provider API and an optional local MCP server"
+files = "Writes temporary screenshots and runs optional provider CLIs"

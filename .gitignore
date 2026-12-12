@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+# Build output (make with the zip step in README) and third-party add-ons
+dist/
