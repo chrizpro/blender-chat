@@ -2,6 +2,8 @@
 
 An AI chat panel for Blender 5.1+ that can inspect and edit the open scene.
 
+**User guide: https://chrizpro.github.io/blender-chat/**
+
 ## Install
 Blender > Edit > Preferences > Get Extensions > (v) > **Install from Disk...** > `dist/blender_chat-0.2.1.zip`.
 Then open the 3D Viewport sidebar (N) > **Chat** tab.

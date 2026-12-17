@@ -3,3 +3,7 @@ __pycache__/
 .venv/
 # Build output (make with the zip step in README) and third-party add-ons
 dist/
+# Docs site (VitePress)
+docs/node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
