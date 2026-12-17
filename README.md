@@ -1,5 +1,9 @@
 # Blender Chat (v0.2.1)
 
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/chrizpro/blender-chat)](https://github.com/chrizpro/blender-chat/releases)
+[![User guide](https://img.shields.io/badge/docs-user%20guide-green)](https://chrizpro.github.io/blender-chat/)
+
 An AI chat panel for Blender 5.1+ that can inspect and edit the open scene.
 
 **User guide: https://chrizpro.github.io/blender-chat/**
@@ -161,4 +165,18 @@ then **API Keys...**, or set `ANTHROPIC_API_KEY` / `OPENAI_API_KEY`). API transp
 recap/summary, retry and the Codex catalog with a stubbed `bpy`. The real-Blender paths were also smoke-tested with the
 `bpy` 5.2 wheel, including live Codex turns (add a cube, "make it red", image color match, resumed sessions).
 
-Parts of the tool design follow the Blender Lab MCP add-on (GPL-3.0-or-later).
+
+## License
+
+Copyright (C) 2026 chrizpro and contributors.
+
+Blender Chat is free software, licensed under the **GNU General Public License
+v3.0 or later** — see [LICENSE](LICENSE). Parts of the tool design follow the
+Blender Lab MCP add-on (GPL-3.0-or-later).
+
+## Contributing & security
+
+Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) for the
+development setup and ground rules, and please follow the
+[Code of Conduct](CODE_OF_CONDUCT.md). To report a security issue, do **not**
+open a public issue; see [SECURITY.md](SECURITY.md).

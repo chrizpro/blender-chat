@@ -1,0 +1,48 @@
+name: Bug report
+description: Something in Blender Chat is not working as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report a bug!
+  - type: input
+    id: blender-version
+    attributes:
+      label: Blender version
+      description: e.g. 5.2 — find it in Blender's splash screen or Help > About
+      placeholder: "5.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Provider and connection
+      options:
+        - Codex — Login (CLI)
+        - Codex — API key
+        - Claude — Login (CLI)
+        - Claude — API key
+        - Not related to a provider
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, what happened instead?
+      placeholder: I typed "make it red" and ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output
+      description: Errors from Blender's console (Window > Toggle System Console) or the chat panel, if any.
+      render: text
+  - type: checkboxes
+    id: no-secrets
+    attributes:
+      label: Privacy check
+      options:
+        - label: This report contains no API keys, tokens or private scene data
+          required: true
