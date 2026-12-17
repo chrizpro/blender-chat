@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement or a new capability
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the workflow or situation, not just the feature.
+      placeholder: When I am working on ..., I wish Blender Chat could ...
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you have in mind
+      description: If you have a concrete idea of how it should work, describe it here. Optional.

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: User guide
+    url: https://chrizpro.github.io/blender-chat/
+    about: Please check the documentation first — many questions are answered there.
+  - name: Security vulnerability
+    url: https://github.com/chrizpro/blender-chat/security/advisories/new
+    about: Do NOT report security issues in public. Use a private security advisory.
